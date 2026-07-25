@@ -1,0 +1,3 @@
+Stock Name : AAPL
+Quantity : 5
+Total Investment : 900
